@@ -1,5 +1,5 @@
 {
-  "selected_model": "Random Forest",
+  "selected_model": "LightGbm",
   "target": "Max Loan Amount (USD)",
   "features": [
     "Employment Years",
