@@ -41,7 +41,7 @@
   "selection_metric": "Validation RMSE (lower is better)",
   "final_test_metrics": {
     "MAE": 18886.45068284899,
-    "RMSE": 25761.55750597896,
+    "RMSE": 25761.557505978955,
     "R2": 0.9930622783146505
   },
   "model_file": "mortgage_model_pipeline.joblib",
