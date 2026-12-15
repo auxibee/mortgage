@@ -1,0 +1,90 @@
+{
+  "selected_model": "LightGBM",
+  "validation_comparison": [
+    {
+      "Model": "LightGBM",
+      "MAE": 13974.355110529568,
+      "RMSE": 20139.573503088395,
+      "R2": 0.9958481153429849
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 18965.290384493645,
+      "RMSE": 27005.717052283668,
+      "R2": 0.9925345469652275
+    },
+    {
+      "Model": "Extra Trees",
+      "MAE": 21779.89055678449,
+      "RMSE": 31008.34531766479,
+      "R2": 0.9901575792836779
+    },
+    {
+      "Model": "Decision Tree",
+      "MAE": 29697.04022008885,
+      "RMSE": 40066.60209073642,
+      "R2": 0.9835672681892728
+    },
+    {
+      "Model": "Gradient Boosting",
+      "MAE": 45151.108408995155,
+      "RMSE": 67764.82399013569,
+      "R2": 0.9529939919365391
+    },
+    {
+      "Model": "Linear Regression",
+      "MAE": 52360.019580264285,
+      "RMSE": 69943.87913435984,
+      "R2": 0.9499223233899181
+    }
+  ],
+  "final_test_metrics": {
+    "MAE": 14313.451342277149,
+    "RMSE": 19770.559776780592,
+    "R2": 0.9959138851160355
+  },
+  "test_rows": 7499,
+  "top_shap_features": [
+    {
+      "Feature": "Annual Income (USD)",
+      "Mean_Absolute_SHAP": 186958.91505107895
+    },
+    {
+      "Feature": "Interest Rate",
+      "Mean_Absolute_SHAP": 89649.61227580807
+    },
+    {
+      "Feature": "Existing Monthly Debt (USD)",
+      "Mean_Absolute_SHAP": 81737.61807005056
+    },
+    {
+      "Feature": "Credit Score",
+      "Mean_Absolute_SHAP": 69915.84738616791
+    },
+    {
+      "Feature": "Down Payment (USD)",
+      "Mean_Absolute_SHAP": 31838.155593752897
+    },
+    {
+      "Feature": "Employment Years",
+      "Mean_Absolute_SHAP": 308.8222872158243
+    },
+    {
+      "Feature": "Loans Repaid",
+      "Mean_Absolute_SHAP": 248.1507994215221
+    },
+    {
+      "Feature": "Job_Doctor",
+      "Mean_Absolute_SHAP": 140.2230211798362
+    },
+    {
+      "Feature": "Job_Lawyer",
+      "Mean_Absolute_SHAP": 133.1712922498872
+    },
+    {
+      "Feature": "Area_Suburban",
+      "Mean_Absolute_SHAP": 102.95807363532232
+    }
+  ],
+  "reason_code_rows": 500
+}
